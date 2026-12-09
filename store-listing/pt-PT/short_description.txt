@@ -1,1 +1,1 @@
-Leia o código QR das faturas portuguesas para a sua Google Sheet, sem escrever.
+Scanner de faturas: leia o código QR e guarde as despesas no Google Sheets.
