@@ -1,1 +1,1 @@
-Scan the QR code on Portuguese invoices into your Google Sheet. No typing.
+Receipt scanner for Portuguese invoices: QR code to Google Sheets and Drive.

@@ -1,1 +1,1 @@
-Receipt2Sheet
+Receipt2Sheet: Invoice Scanner
